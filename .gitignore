@@ -222,3 +222,7 @@ _vizdoom.ini
 
 # Local validator / scorer artifacts
 *.lmp
+
+# Dev-loop artifacts (generated with the scorer's private generator settings; don't publish)
+training/dev/maps/
+training/dev/shots/
